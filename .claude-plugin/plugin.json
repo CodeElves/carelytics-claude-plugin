@@ -1,0 +1,23 @@
+{
+  "name": "carelytics",
+  "displayName": "Carelytics",
+  "version": "1.0.0",
+  "description": "Ask about your dental clinics in Carelytics: KPIs, the morning huddle, the staff schedule, your time off and to-dos, and clinic policies. Read-only.",
+  "author": {
+    "name": "Carelytics",
+    "email": "info@carelytics.io",
+    "url": "https://carelytics.io"
+  },
+  "homepage": "https://carelytics.io/ai",
+  "privacyPolicyUrl": "https://carelytics.io/privacy",
+  "repository": "https://github.com/CodeElves/carelytics-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "dental",
+    "clinic",
+    "kpi",
+    "schedule",
+    "huddle"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "carelytics": {
+      "type": "http",
+      "url": "https://carelytics.app/mcp"
+    }
+  }
+}
